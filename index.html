@@ -39,8 +39,50 @@ meter{width:75px;float:right;margin-top:8px}#toast{position:fixed;left:50%;top:1
 @media(max-width:1050px){#tabs button{padding:0 6px;font-size:12px}#fresh span{display:none}}
 @media(max-width:900px){main{max-width:680px;padding-bottom:calc(86px + env(safe-area-inset-bottom))}header{height:64px;margin-bottom:12px}#tabs{position:fixed;inset:auto 0 0;z-index:4;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--paper);padding:4px 5px calc(5px + env(safe-area-inset-bottom));border-top:1px solid #ffffff29}#tabs button{min-height:37px}.grid,.editing .grid{display:block}.editing section{position:static}.editing figure{height:122px;min-height:0}.editing nav,.editing .tools,.editing #quick,.editing #now,.editing #volumeLabel{display:none}.editing .caption b{font-size:22px}.editing .transport{margin:8px 0 16px}.editing #play{width:48px;height:48px}#stations{max-height:none;overflow:visible;padding:0}#now{margin:5px 0}.actions button{padding:7px 9px}#quick button{font-size:12px}.transport{margin:12px 0}.tools{margin-top:8px;padding-top:8px}.focus #tabs{display:none}}
 @media(max-width:400px){.tools button{font-size:12px}.tools svg{width:15px}header sup{font-size:10px}#track{font-size:12px}.caption b{font-size:24px}.caption small{font-size:11px}}
-#star{width:48px;padding:0}#star svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;fill:none}#star[aria-pressed=true] svg{fill:currentColor}</style>
-<main><header><svg viewBox="0 0 36 36"><path stroke="currentColor" stroke-linecap="round" stroke-width="3.5" d="M3 15v6M10 9v18M17 3v30M24 11v14M31 15v6"/></svg><h1>STILL SIGNAL</h1><sup>2.0</sup><div id=tabs></div><button class=push id=presets title="Мои подборки"></button><button id=settings title="Настройки"></button></header>
+#star{width:48px;padding:0}#star svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;fill:none}#star[aria-pressed=true] svg{fill:currentColor}/* Ink, wisteria and pale celadon / rice paper, plum and cherry blossom */
+body {color-scheme:dark;--ink:#f7f3f5;--muted:var(--light);--edge:#ffffff26;--soft:var(--card);--active:var(--light);--mark:var(--accent);--symbol:var(--accent);--line:var(--edge);color:var(--ink)}
+body[data-tone="0"]{--muted:#c9c4d9;--soft:#383345;--edge:#dbd3fa26;--mark:#efb9c9;--active:#d2c3e6;background:linear-gradient(145deg,#373048 0,#252537 43%,#1e2c34 100%) fixed}
+body[data-tone="6"]{color-scheme:light;--ink:#3d3544;--muted:#655966;--edge:#533c522b;--soft:#fffaf4;--active:#c2ded2;--mark:#9c4b60;--symbol:#51615e;background:linear-gradient(145deg,#f7e4dc 0,#faf5e9 42%,#e0efe7 100%) fixed}
+header>svg,header sup,#star{color:var(--mark)}
+header button{padding:0 10px}
+#tabs button{color:var(--muted)}
+#tabs button.on,#play,button.on,#items button.on,#play:hover{background:var(--accent);color:#242032}
+#play{box-shadow:0 4px 20px #11111d22}
+body[data-tone="6"] #play{box-shadow:0 5px 18px #aa5b6626}
+article select,dialog select,article input:not([type=range]),#stationSearch,article button,.actions button,#items button,dialog{background:var(--soft);border:1px solid var(--edge);color:var(--ink)}
+dialog{background:var(--paper)}
+option{background:var(--paper);color:var(--ink)}
+#stationSearch::placeholder,article p,#diag,#now,#meta,footer,#stations span,article label,dialog label,#volumeLabel{color:var(--muted);opacity:1}
+article details,.tools,header,#tabs{border-color:var(--edge)}
+article button.on,.actions button.on,#stations .chosen{background:var(--active);color:#29263a}
+#stations .chosen:after{color:#554063}
+#stations .chosen span{color:#454453}
+#stations{scrollbar-color:var(--mark) transparent}
+#stationSearch:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--mark);outline-offset:-2px}
+#pad{color:white}#pad small{left:50%;transform:translateX(-50%)}
+input[type=range],article input[type=range]{accent-color:var(--mark)}
+#help{color:var(--mark)}
+header button:hover,.transport button:hover,.tools button:hover,#tabs button:not(.on):hover,#stations button:not(.chosen):hover{background:var(--soft)}
+article button:hover,.actions button:hover{border-color:var(--mark)}
+figure{box-shadow:0 8px 26px #16152619}
+figure:after{background:linear-gradient(#11102760,transparent 28%,transparent 54%,#121124ef)}
+nav option{color:var(--ink)}
+.editing figure:not(.big):not(:fullscreen){aspect-ratio:15/8;height:auto;min-height:0}
+@media(min-width:901px) and (max-width:1160px){header{gap:4px}header button{padding-inline:6px}#tabs button{font-size:12px;padding:0 6px}h1{font-size:17px}}
+@media(max-width:900px){
+ header{gap:5px}header>button{width:42px;padding:0}
+ .editing figure:not(.big):not(:fullscreen){width:100%;max-height:300px;aspect-ratio:15/8}
+ .editing .caption{bottom:7%}
+ .editing .caption b{font-size:clamp(22px,6vw,29px)}
+ .editing #track{font-size:12px;margin-bottom:3px}
+ .editing .caption small{margin-top:3px}
+ .editing .transport{margin:8px 0 13px}
+ .editing .transport #play{height:48px;width:48px}
+ #tabs{box-shadow:0 -4px 22px #1010290c}
+}
+@media(max-width:360px){header>svg{width:24px}header>button{width:37px}header h1{font-size:14px}header{gap:3px}}
+</style>
+<main><header><svg viewBox="0 0 36 36"><path stroke="currentColor" stroke-linecap="round" stroke-width="3.5" d="M3 15v6M10 9v18M17 3v30M24 11v14M31 15v6"/></svg><h1>STILL SIGNAL</h1><sup>2.0</sup><div id=tabs></div><button class=push id=daynight></button><button id=presets title="Мои подборки"></button><button id=settings title="Настройки"></button></header>
 <div class=grid><section><figure><canvas></canvas><nav><span id=status></span><select class=push aria-label="Вид экрана" id=mode></select><button id=full title="На весь экран"></button></nav>
 <div class=caption><div id=track></div><b id=title></b><div class=row><small id=genre></small><output class=push id=clock>00:00:00</output></div></div></figure><div id=help hidden>Звук не запустился. Откройте страницу в Safari или Chrome и нажмите ▶ ещё раз.<button id=retry>Повторить запуск</button></div>
 <div class="row transport"><button id=fresh title="Новый вариант звучания"></button><button id=prev title="Предыдущая станция"></button><button id=play></button><button id=next title="Следующая станция"></button><button id=star title="Сохранить в избранное" aria-label="Избранное" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.75 C10.4 19.35 2 13.65 2 8.75 C2 5.55 4.35 3.25 7.5 3.25 C9.4 3.25 11 4.24 12 5.85 C13 4.24 14.6 3.25 16.5 3.25 C19.65 3.25 22 5.55 22 8.75 C22 13.65 13.6 19.35 12 20.75 Z"/></svg></button></div>
@@ -474,8 +516,10 @@ function landscape(dst,id,t,amp){
  for(let i=0;i<55;i++){let x=r()*240+S(t+i)*4,y=55+r()*67+C(t+i)*3;disk(x,y,2,'#edff6333');box(x,y,1,1,light)}
  }
  dst.imageSmoothingEnabled=false
- let w=Math.min(240,128*dst.canvas.width/dst.canvas.height)
- dst.drawImage(raster,(240-w)/2,0,w,128,0,0,1000,500)
+ // Cover the viewport with square pixels, including landscape fullscreen.
+ const ratio=dst.canvas.width/Math.max(1,dst.canvas.height)
+ const w=Math.min(240,128*ratio),h=Math.min(128,240/ratio)
+ dst.drawImage(raster,(240-w)/2,(128-h)/2,w,h,0,0,1000,500)
 }
 function thumbnail(id){let c=document.createElement('canvas');c.width=116;c.height=92;let g=c.getContext('2d');g.scale(.116,.184);landscape(g,id,0,0);return c.toDataURL()}
 
@@ -689,10 +733,18 @@ function range(p,name,obj,key,min=0,max=100,fn=drawQuiet){
 }
 function drawQuiet(){send();genre.textContent=genres[o.id]+' · '+tempo(o)+' BPM';paint(0,true)}
 function switcher(p,name,obj,k,fn=draw){let b=button(p,name,()=>{obj[k]=!obj[k];b.classList.toggle('on',obj[k]);fn()});b.classList.toggle('on',!!obj[k]);return b}
+const toneBtn=$('#daynight')
+toneBtn.onclick=()=>{o.theme=o.theme===6?0:6;draw();if(current===5)$('article select').selectedIndex=o.theme}
 function applyTheme(){
- let colors=[['#101023','#2b2744','#ffaf98','#e0dafa'],['#081f20','#1c3934','#c3e39b','#d5edce'],['#26151d','#462732','#ffb18e','#ffe3cc'],['#171719','#303035','#ededed','#dedede'],['#071710','#112f24','#9bebae','#c5f1c6']]
+ let colors=[['#242536','#373347','#addbcf','#d3c9e6'],['#081f20','#1c3934','#c3e39b','#d5edce'],['#26151d','#462732','#ffb18e','#ffe3cc'],['#171719','#303035','#ededed','#dedede'],['#071710','#112f24','#9bebae','#c5f1c6'],null,['#faf5ed','#eee3d8','#f0b4b1','#635368']]
  let c=colors[o.theme===5?([0,2,2,0,0,1,1,2,1][(o.world>=0?o.world:o.id)%9]):o.theme]||colors[0]
  ;['--paper','--card','--accent','--light'].forEach((k,i)=>document.body.style.setProperty(k,c[i]))
+ let day=o.theme===6
+ document.body.dataset.tone=String(o.theme)
+ $('meta[name="theme-color"]').content=c[0]
+ toneBtn.title=day?'Включить ночную тему':'Включить дневную тему'
+ toneBtn.setAttribute('aria-label',toneBtn.title)
+ toneBtn.innerHTML=icon(day?'M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z':'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5')
  $('#now').textContent=emotion(o)+' · '+keyLabel(o)+' · '+(o.only?'Только окружение':o.world>=0?worlds[o.world][0]:o.blend.some(p=>p.id>=0&&p.w)?'Смешанный жанр':'Непрерывный эфир')
  if('mediaSession' in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:track(o),artist:'STILL SIGNAL',album:names[o.id]})
 }
@@ -881,7 +933,7 @@ function collection(){
  historySearch.oninput=()=>Array.from(historyRows.children).forEach(e=>e.hidden=!e.textContent.toLowerCase().includes(historySearch.value.toLowerCase()))
 }
 function preferences(){
- select(area,'Тема',['Полночь','Лес','Закат','Графит','Терминал','По обложке'],o.theme,i=>{o.theme=i;draw()})
+ select(area,'Тема',['Ночь · Глициния','Лес','Закат','Графит','Терминал','По обложке','День · Сакура'],o.theme,i=>{o.theme=i;draw()})
  select(area,'Качество',['Экономичное','Сбалансированное','Максимальное'],o.quality,i=>{o.quality=i;draw()})
  select(area,'Выход',['Вручную','Наушники','Мониторы','Динамик телефона','Фон','Ночной режим'],0,i=>{if(i){[o.bass,o.mid,o.high,o.width,o.compress]=[[0,0,-1,88,40],[0,0,0,100,20],[-4,3,1,55,78],[0,-1,-3,90,50],[-3,0,-4,70,95]][i-1];draw();render()}})
  select(area,'Автосмена',['Одна станция','Случайно','Похожие','Избранное','Исследование','По истории'],o.radio,i=>{o.radio=i;o.journey=false;travel=info.t+360;draw()})
