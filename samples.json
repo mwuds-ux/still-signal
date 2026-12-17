@@ -1,0 +1,200 @@
+{
+  "license": "CC0-1.0",
+  "author": "Versilian Studios LLC / VCSL contributors",
+  "source": "https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "format": "mono PCM S16LE 24000 Hz, sequential, no loops",
+  "samples": [
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav",
+      "bank": "kit.pcm",
+      "root": null,
+      "velocity": 5,
+      "offset": 0,
+      "frames": 12000
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr2_Sum.wav",
+      "bank": "kit.pcm",
+      "root": null,
+      "velocity": 5,
+      "offset": 12000,
+      "frames": 12000
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v5_rr1_Mid.wav",
+      "bank": "kit.pcm",
+      "root": null,
+      "velocity": 5,
+      "offset": 24000,
+      "frames": 12000
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v5_rr2_Mid.wav",
+      "bank": "kit.pcm",
+      "root": null,
+      "velocity": 5,
+      "offset": 36000,
+      "frames": 12000
+    },
+    {
+      "path": "Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v2_rr1_Mid.wav",
+      "bank": "kit.pcm",
+      "root": null,
+      "velocity": 2,
+      "offset": 48000,
+      "frames": 12000
+    },
+    {
+      "path": "Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v2_rr2_Mid.wav",
+      "bank": "kit.pcm",
+      "root": null,
+      "velocity": 2,
+      "offset": 60000,
+      "frames": 12000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v2_rr1_Player.wav",
+      "bank": "key00",
+      "root": 36,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v3_rr1_Player.wav",
+      "bank": "key00",
+      "root": 36,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#1_v2_rr1_Player.wav",
+      "bank": "key01",
+      "root": 42,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#1_v3_rr1_Player.wav",
+      "bank": "key01",
+      "root": 42,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v2_rr1_Player.wav",
+      "bank": "key02",
+      "root": 48,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v3_rr1_Player.wav",
+      "bank": "key02",
+      "root": 48,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#2_v2_rr1_Player.wav",
+      "bank": "key10",
+      "root": 54,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#2_v3_rr1_Player.wav",
+      "bank": "key10",
+      "root": 54,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v2_rr1_Player.wav",
+      "bank": "key11",
+      "root": 60,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v3_rr1_Player.wav",
+      "bank": "key11",
+      "root": 60,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#3_v2_rr1_Player.wav",
+      "bank": "key12",
+      "root": 66,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#3_v3_rr1_Player.wav",
+      "bank": "key12",
+      "root": 66,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v2_rr1_Player.wav",
+      "bank": "key20",
+      "root": 72,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v3_rr1_Player.wav",
+      "bank": "key20",
+      "root": 72,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#4_v2_rr1_Player.wav",
+      "bank": "key21",
+      "root": 78,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#4_v3_rr1_Player.wav",
+      "bank": "key21",
+      "root": 78,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v2_rr1_Player.wav",
+      "bank": "key22",
+      "root": 84,
+      "velocity": 2,
+      "offset": 0,
+      "frames": 72000
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v3_rr1_Player.wav",
+      "bank": "key22",
+      "root": 84,
+      "velocity": 3,
+      "offset": 72000,
+      "frames": 72000
+    }
+  ]
+}
