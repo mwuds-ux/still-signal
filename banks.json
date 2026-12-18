@@ -1,0 +1,376 @@
+{
+  "license": "CC0-1.0",
+  "format": "mono 24000 Hz s16le, concatenated file order, no loops",
+  "banks": {
+    "ep": [
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_G%232_vl2.wav",
+        "root": 44,
+        "offset": 0,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_C3_vl2.wav",
+        "root": 48,
+        "offset": 72000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl2.wav",
+        "root": 52,
+        "offset": 144000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav",
+        "root": 56,
+        "offset": 216000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav",
+        "root": 60,
+        "offset": 288000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav",
+        "root": 64,
+        "offset": 360000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav",
+        "root": 68,
+        "offset": 432000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav",
+        "root": 72,
+        "offset": 504000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_E5_vl2.wav",
+        "root": 76,
+        "offset": 576000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_G%235_vl2.wav",
+        "root": 80,
+        "offset": 648000,
+        "frames": 72000
+      }
+    ],
+    "vibe": [
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F2_v1_rr1_Main.wav",
+        "root": 53,
+        "offset": 0,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C3_v1_rr2_Main.wav",
+        "root": 60,
+        "offset": 72000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v1_rr1_Main.wav",
+        "root": 67,
+        "offset": 144000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v1_rr1_Main.wav",
+        "root": 71,
+        "offset": 216000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F4_v1_rr1_Main.wav",
+        "root": 77,
+        "offset": 288000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v1_rr1_Main.wav",
+        "root": 84,
+        "offset": 360000,
+        "frames": 72000
+      }
+    ],
+    "bass": [
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%230_v1_rr1.wav",
+        "root": 30,
+        "offset": 0,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v1_rr1.wav",
+        "root": 34,
+        "offset": 72000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav",
+        "root": 40,
+        "offset": 144000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav",
+        "root": 45,
+        "offset": 216000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C%232_v1_rr1.wav",
+        "root": 49,
+        "offset": 288000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G%232_v1_rr1.wav",
+        "root": 56,
+        "offset": 360000,
+        "frames": 72000
+      }
+    ],
+    "cello": [
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C1_v1_1.wav",
+        "root": 36,
+        "offset": 0,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav",
+        "root": 43,
+        "offset": 72000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav",
+        "root": 47,
+        "offset": 144000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_F2_v1_1.wav",
+        "root": 53,
+        "offset": 216000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C3_v1_1.wav",
+        "root": 60,
+        "offset": 288000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G3_v1_1.wav",
+        "root": 67,
+        "offset": 360000,
+        "frames": 72000
+      }
+    ],
+    "violin": [
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_A2_v1.wav",
+        "root": 57,
+        "offset": 0,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+        "root": 62,
+        "offset": 72000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+        "root": 69,
+        "offset": 144000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+        "root": 76,
+        "offset": 216000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_B4_v1.wav",
+        "root": 83,
+        "offset": 288000,
+        "frames": 72000
+      }
+    ],
+    "harp": [
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C3_mf.wav",
+        "root": 48,
+        "offset": 0,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G3_mf.wav",
+        "root": 55,
+        "offset": 72000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_B3_mf.wav",
+        "root": 59,
+        "offset": 144000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_F4_mf.wav",
+        "root": 65,
+        "offset": 216000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C5_mf.wav",
+        "root": 72,
+        "offset": 288000,
+        "frames": 72000
+      }
+    ],
+    "flute": [
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C3_v1_1.wav",
+        "root": 60,
+        "offset": 0,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav",
+        "root": 64,
+        "offset": 72000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav",
+        "root": 72,
+        "offset": 144000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav",
+        "root": 76,
+        "offset": 216000,
+        "frames": 72000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C5_v1_1.wav",
+        "root": 84,
+        "offset": 288000,
+        "frames": 72000
+      }
+    ],
+    "beats": [
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/karoryfer/kicks/kick_Polmuz_mod_20_clean.wav",
+        "root": null,
+        "offset": 0,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/karoryfer/kicks/kick_Szpaderski_24_dampened.wav",
+        "root": null,
+        "offset": 9000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/karoryfer/snares/snare_10x6.wav",
+        "root": null,
+        "offset": 18000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/karoryfer/snares/snare_12x5.wav",
+        "root": null,
+        "offset": 27000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/sdbkit-hatclsd.wav",
+        "root": null,
+        "offset": 36000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/synthkit-hatclsd.wav",
+        "root": null,
+        "offset": 45000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/kicks/sdbkit-kick.wav",
+        "root": null,
+        "offset": 54000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/kicks/x0xproc1-kick.wav",
+        "root": null,
+        "offset": 63000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/snares/sdbkit-snare.wav",
+        "root": null,
+        "offset": 72000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/snares/x0xproc1-snare.wav",
+        "root": null,
+        "offset": 81000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/x0xproc1-hatclsd.wav",
+        "root": null,
+        "offset": 90000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/x0xproc2-hatclsd.wav",
+        "root": null,
+        "offset": 99000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/x0xproc1-rimshot.wav",
+        "root": null,
+        "offset": 108000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/stargatedaw/stargate-sample-pack/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/snares/synthkit-snare.wav",
+        "root": null,
+        "offset": 117000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav",
+        "root": null,
+        "offset": 126000,
+        "frames": 9000
+      },
+      {
+        "src": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr2.wav",
+        "root": null,
+        "offset": 135000,
+        "frames": 9000
+      }
+    ]
+  }
+}
